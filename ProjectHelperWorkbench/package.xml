@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package format="1" xmlns="https://wiki.freecad.org/Package_Metadata">
+  <name>CadViper</name>
+  <description>
+    A dockable helper panel for FreeCAD and the foundation for a FreeCAD agent.
+    Bundles read-only document introspection and simple geometry actions behind a
+    tool registry that a future LLM-backed agent can call.
+  </description>
+  <version>0.1.0</version>
+  <date>2026-06-16</date>
+  <maintainer email="araxnar@gmail.com">Rahnar</maintainer>
+  <license>MIT</license>
+  <content>
+    <workbench>
+      <classname>ProjectHelperWorkbench</classname>
+      <subdirectory>./</subdirectory>
+      <name>CadViper</name>
+      <description>CadViper project helper tools.</description>
+    </workbench>
+  </content>
+</package>
